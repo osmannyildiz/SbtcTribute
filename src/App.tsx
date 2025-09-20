@@ -1,7 +1,13 @@
+import { ConnectWalletButton } from "./components/ConnectWalletButton";
+import { TributeForm } from "./components/TributeForm";
+import { TributeHistory } from "./components/TributeHistory";
+
 export function App() {
   return (
-    <main className="mx-auto max-w-xl">
-      <h1 className="text-3xl font-bold underline">Hello world!</h1>
+    <main className="mx-auto flex max-w-xl flex-col gap-6 py-6">
+      <ConnectWalletButton />
+      <TributeForm />
+      <TributeHistory />
     </main>
   );
 }
